@@ -1,3 +1,7 @@
 **Wiki**
 
-* [Home](https://github.com/alinaabro/Wissenschaftliches-Arbeiten-GitHub-Projekt/wiki)
+* [Home](https://github.com/alinaabro/Wissenschaftliches-Arbeiten-GitHub-Projekt/Home)
+* [Datenaufbereitung](https://github.com/alinaabro/Wissenschaftliches-Arbeiten-GitHub-Projekt/Datenaufbereitung)
+* [Analysefunktionen](https://github.com/alinaabro/Wissenschaftliches-Arbeiten-GitHub-Projekt/Analysefunktionen)
+* [Durchführung der Analyse](https://github.com/alinaabro/Wissenschaftliches-Arbeiten-GitHub-Projekt/Durchführung-der-Analyse)
+* [Ergebnisse](https://github.com/alinaabro/Wissenschaftliches-Arbeiten-GitHub-Projekt/Ergebnisse)
