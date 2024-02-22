@@ -1,3 +1,3 @@
 **Wiki**
 
-* [Home](https://github.com/Wissenschaftliches-Arbeiten-Github-Projekt/wiki/Datenaufbereitung)
+* [Home](https://github.com/wissenschaftliches-arbeiten-github-projekt/wiki/home)
