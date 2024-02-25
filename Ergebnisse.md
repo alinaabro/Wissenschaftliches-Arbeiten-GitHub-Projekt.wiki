@@ -47,6 +47,15 @@ Für den Zustiegshafen zeigt die Kontingenztafel ebenfalls eine gewisse Abhängi
 Für die Anrede zeigt die Kontingenztafel eine starke Abhängigkeit vom Überleben: Frauen mit der Anrede "Mrs" hatten tendenziell eine höhere Überlebensrate im Vergleich zu Männern mit der Anrede "Mr" oder anderen Anreden. Der Chi-Quadrat-Test ergab einen sehr signifikanten Zusammenhang zwischen der Anrede und dem Überleben (X² = 293.09, df = 3, p < 0.0001).
 Für die Bordseite zeigt die Kontingenztafel eine gewisse Abhängigkeit vom Überleben: Passagiere, die sich auf der Steuerbordseite befanden, hatten tendenziell eine höhere Überlebensrate im Vergleich zu denen auf der Backbordseite. Der Chi-Quadrat-Test ergab einen signifikanten Zusammenhang zwischen der Bordseite und dem Überleben (X² = 5.1091, df = 1, p = 0.0238). Wobei hier viele fehlende Werte vorhanden Waren, welche wahrscheinlich das Ergebnis verfälschen.
 
+###Deskriptive bivariate Statistiken für den Zusammenhang zwischen einer metrischen und einer dichotomen Variablen
+Die einzelne dichotome Variable in unserem Datensatz ist die Variable "Survived" und die beiden einzelnen metrischskalierten Merkmale sind die Merkmale
+"Age" und "Fare". Wenn man die Funktion `katbinom(x,y, na.rm = TRUE)` mit `x = daten$Age` bzw. `x = daten$Fare` und `y = daten$Survived` anwendet,
+erhält man die drei Korrelationskoeffizienten. Bei `katbinom(x = daten$Age, y = daten$Survived, na.rm = TRUE)` erhält man  für  den Pearson-Koeffizienten
+einen Wert von -0.0916295, für Kendalls-Tau einen Wert von -0.06033176 und für den Spearman-Koeffizienten einen Wert von -0.07271755. In allen drei 
+Fällen ist kein signifikanter negativer Zusammenhang zwischen den Variablen zu erkennen, d.h. dass ich mit dem Alter der Person nicht das Überleben erklären kann.
+Bei `katbinom(x = daten$Fare, y = daten$Survived, na.rm = TRUE)` erhält man  für  den Pearson-Koeffizienten
+einen Wert von 0.2573065, für Kendalls-Tau einen Wert von 0.2662286 und für den Spearman-Koeffizienten einen Wert von 0.3237361. Hier ist besonders
+bei dem Spearman-Koeffizienten ein guter Wert für einen positiven Zusammenhang zu erkennen. Man kann nach den Koeffizienten also durchaus davon ausgehen, dass man das Überleben der Person mit dem Ticketpreis erklären. Möglicherweise befand eine Person mit einem teureren Ticket an einem sichereren und besseren Ort auf dem Schiff als eine Person mit einem vergleichsweise billigem Ticket und hat so eine höhere Chance überlebt zu haben.
 
 ### Mosaikplots
 
