@@ -15,6 +15,16 @@ Die minimale Anzahl von Geschwistern oder Ehefrauen an Bord war 0, was darauf hi
 Das erste Quartil, das bei 0 liegt, zeigt, dass 25% der Passagiere entweder keine Geschwister oder Ehefrauen an Bord hatten. Das dritte Quartil, das ebenfalls bei 1 liegt, deutet darauf hin, dass 75% der Passagiere entweder keine oder höchstens eine Person als Begleitung hatten.
 
 
+
+Die Analyse der Ticketpreise der Passagiere an Bord der Titanic liefert folgende Interessante Erkenntnisse:
+Der durchschnittliche Ticketpreis beträgt etwa 32,20 Einheiten der jeweiligen Währung. Dies spiegelt den Mittelwert der gezahlten Preise wider, wobei einige Passagiere weniger zahlten, während andere mehr zahlten.
+Der Median liegt bei 14,45 Einheiten. Dies bedeutet, dass die Hälfte der Passagiere diesen Betrag oder weniger für ihr Ticket zahlte, während die andere Hälfte mehr zahlte. Dies verdeutlicht, dass die Mehrheit der Passagiere eher niedrige Preise zahlte, obwohl es auch Passagiere gab, die bereit waren, erheblich mehr zu zahlen.
+Die Standardabweichung beträgt etwa 49,69 Einheiten, was darauf hinweist, dass die Ticketpreise relativ stark variieren und nicht nur um den Durchschnitt herum konzentriert sind. Dies bedeutet, dass es eine beträchtliche Streuung der Preise gab, wobei einige Tickets weit über dem Durchschnittspreis lagen.
+Die Varianz, die bei etwa 2469,44 liegt, gibt an, wie stark die Ticketpreise um den Mittelwert herum streuen. Dies bestätigt die Beobachtung der beträchtlichen Variation der Preise.
+Die Spanne der Preise war erheblich, mit einem Minimum von 0 Einheiten und einem Maximum von 512,33 Einheiten. Dies verdeutlicht die Bandbreite der finanziellen Investitionen der Passagiere für ihre Überfahrt.
+Das erste Quartil liegt bei etwa 7,91 Einheiten, was bedeutet, dass ein Viertel der Passagiere 7,91 Einheiten oder weniger für ihre Tickets zahlte. Das dritte Quartil liegt bei etwa 31 Einheiten, was darauf hinweist, dass 75% der Passagiere 31 Einheiten oder weniger zahlten.
+
+
 ### Deskriptive Statistiken für kategoriale Variablen
 Der folgende Abschnitt beschäftigt sich mit den kategorialen Merkmalen des Datensatzes. Beginnen wir mit der Überlebensrate: Von den 891 betrachteten Passagieren überlebten 342, was einer relativen Häufigkeit von 38,38% entspricht. Die Mehrheit der Passagiere, nämlich 549 Personen oder 61,62%, überlebte das Unglück nicht. Die empirische Entropie dieser Variable, berechnet nach Boltzmann, beträgt 0,9607, was auf eine hohe Diversität innerhalb der Überlebensdaten hinweist.   
 Betrachten wir nun die Variable "Pclass", welche die Klasse des Reisenden auf einer ordinalen Skala von 1 bis 3 angibt, wobei 1 die höchste Klasse ist. In der ersten Klasse reisten 216 Personen, was 24,24% der Passagiere entspricht. Die zweite Klasse zählte 184 Reisende, was einer relativen Häufigkeit von 20,65% gleichkommt. Die dritte Klasse war mit 491 Personen oder 55,11% der Passagiere am stärksten vertreten. Die empirische Entropie für die Klassenverteilung beträgt 0,90811, was ebenfalls eine signifikante Diversität in der Verteilung der Passagiere nach Klasse anzeigt.  
