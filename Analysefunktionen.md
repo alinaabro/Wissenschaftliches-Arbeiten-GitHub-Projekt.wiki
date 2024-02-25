@@ -1,1 +1,2 @@
-...hier eintragen...
+2(v) Funktion: visualisierung(merkmal1, merkmal2, merkmal3, m1name, m2name, m3name)
+Bei der Darstellung 3er kategorialer Merkmale wurde sich hier für die Verwendung eines Mosaikplots entscheiden. Auch wenn dieser für nicht direkt intuitiv zu verstehen ist, so lassen sich mehrere Merkmale mit diesem am anschaulichsten darstellen. Lesbarkeitsprobleme treten hierbei auf wenn kardinale Merkmale verwendet werden welche einen großen Wertebereich annehmen können.
