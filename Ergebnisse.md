@@ -47,7 +47,7 @@ Für den Zustiegshafen zeigt die Kontingenztafel ebenfalls eine gewisse Abhängi
 Für die Anrede zeigt die Kontingenztafel eine starke Abhängigkeit vom Überleben: Frauen mit der Anrede "Mrs" hatten tendenziell eine höhere Überlebensrate im Vergleich zu Männern mit der Anrede "Mr" oder anderen Anreden. Der Chi-Quadrat-Test ergab einen sehr signifikanten Zusammenhang zwischen der Anrede und dem Überleben (X² = 293.09, df = 3, p < 0.0001).
 Für die Bordseite zeigt die Kontingenztafel eine gewisse Abhängigkeit vom Überleben: Passagiere, die sich auf der Steuerbordseite befanden, hatten tendenziell eine höhere Überlebensrate im Vergleich zu denen auf der Backbordseite. Der Chi-Quadrat-Test ergab einen signifikanten Zusammenhang zwischen der Bordseite und dem Überleben (X² = 5.1091, df = 1, p = 0.0238). Wobei hier viele fehlende Werte vorhanden Waren, welche wahrscheinlich das Ergebnis verfälschen.
 
-### Deskriptive bivariate Statistiken für den Zusammenhang zwischen einer metrischen und einer dichotomen Variablen
+### Deskriptive bivariate Statistiken für den Zusammenhang zwischen einer metrischen und einer dichotomen Variable
 Die einzelne dichotome Variable in unserem Datensatz ist die Variable "Survived" und die beiden einzelnen metrisch-skalierten Merkmale sind die Merkmale
 "Age" und "Fare". Wenn man die Funktion `katbinom(x,y, na.rm = TRUE)` mit `x = daten$Age` bzw. `x = daten$Fare` und `y = daten$Survived` anwendet,
 erhält man die drei Korrelationskoeffizienten. Bei `katbinom(x = daten$Age, y = daten$Survived, na.rm = TRUE)` erhält man  für  den Pearson-Koeffizienten
