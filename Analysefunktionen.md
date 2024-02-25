@@ -9,7 +9,7 @@ Diese Funktion generiert eine Häufigkeitstabelle für kategoriale Variablen, di
 **2(iii)** Funktion: `bivariate_stat()`
 Die dritte Funktion „bivariate_stat“, dient der geeigneten bivariate und deskriptiven Analyse zwischen den Zusammenhang von  zwei kategorialen Variablen. Dabei wird eine Kontingenztabelle erstellt und Chiquadrat ausgerechnet. 
 
-**2(iv)** Funktion: `katbinom`
+**2(iv)** Funktion: `katbinom(x,y, na.rm = FALSE)`
 Die vierte Funktion gibt geeignete deskriptive bivariate Statistiken für den
 Zusammenhang zwischen einer metrischen und einer dichotomen Variable aus. Hier sind die drei Korrelationsmaße nach Pearson, Spearman 
 und für Kendalls Tau für die beiden Merkmale berechnet worden. Die Werte werden mithilfe der in R implementierten Funktion `cor(...)`
