@@ -7,6 +7,12 @@ Die Standardabweichung von etwa 13,29 Jahren deutet darauf hin, dass die Altersd
 Das jüngste Passagieralter beträgt lediglich 0,42 Jahre (etwa 5 Monate), während das älteste Alter 80 Jahre beträgt. Dies verdeutlicht die Bandbreite der Altersgruppen an Bord der Titanic.
 Die Quartile bieten weitere Einblicke in die Verteilung der Daten. Das erste Quartil liegt bei etwa 21,85 Jahren, was bedeutet, dass 25% der Passagiere 21,85 Jahre oder jünger waren. Das dritte Quartil hingegen liegt bei etwa 35,99 Jahren, was darauf hinweist, dass 75% der Passagiere 35,99 Jahre oder jünger waren.
 
+Die Analyse der Anzahl der Geschwister und Ehefrauen an Bord der Titanic liefert interessante Erkenntnisse über die soziale Dynamik der Passagiere während ihrer Reise. Der Durchschnittswert liegt bei etwa 0,52, was darauf hindeutet, dass die Mehrheit der Passagiere entweder alleine reiste oder nur eine geringe Anzahl von Geschwistern oder Ehefrauen mit an Bord hatte.
+Der Median, der bei 0 liegt, verdeutlicht, dass die Hälfte der Passagiere keine Geschwister oder Ehefrauen an Bord hatte, während die andere Hälfte höchstens eine Person als Begleitung hatte. Dies deutet darauf hin, dass Familienmitglieder oder Ehepartner seltener zusammen reisten oder zumindest nicht in großer Anzahl.
+Die Standardabweichung von etwa 1,10 zeigt eine gewisse Variation in den Daten, jedoch ist sie im Vergleich zu anderen Merkmalen wie dem Alter der Passagiere relativ gering. Dies bedeutet, dass die Anzahl der Geschwister und Ehefrauen tendenziell weniger variierte.
+Die Varianz, die bei etwa 1,22 liegt, bestätigt diese Beobachtung und zeigt, dass die Daten um den Mittelwert herum nicht stark gestreut sind.
+Die minimale Anzahl von Geschwistern oder Ehefrauen an Bord war 0, was darauf hinweist, dass einige Passagiere alleine reisten. Die maximale Anzahl lag bei 8, was zeigt, dass es vereinzelt auch Passagiere gab, die mit einer größeren Anzahl von Begleitpersonen reisten.
+Das erste Quartil, das bei 0 liegt, zeigt, dass 25% der Passagiere entweder keine Geschwister oder Ehefrauen an Bord hatten. Das dritte Quartil, das ebenfalls bei 1 liegt, deutet darauf hin, dass 75% der Passagiere entweder keine oder höchstens eine Person als Begleitung hatten.
 
 
 ### Deskriptive Statistiken für kategoriale Variablen
