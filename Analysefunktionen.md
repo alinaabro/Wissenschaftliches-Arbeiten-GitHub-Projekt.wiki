@@ -9,6 +9,12 @@ Diese Funktion generiert eine Häufigkeitstabelle für kategoriale Variablen, di
 **2(iii)** Funktion: `bivariate_stat()`
 Die dritte Funktion „bivariate_stat“, dient der geeigneten bivariate und deskriptiven Analyse zwischen den Zusammenhang von  zwei kategorialen Variablen. Dabei wird eine Kontingenztabelle erstellt und Chiquadrat ausgerechnet. 
 
+**2(iv)** Funktion: `katbinom`
+Die vierte Funktion gibt geeignete deskriptive bivariate Statistiken für den
+Zusammenhang zwischen einer metrischen und einer dichotomen Variable aus. Hier sind die drei Korrelationsmaße nach Pearson, Spearman 
+und für Kendalls Tau für die beiden Merkmale berechnet worden. Die Werte werden mithilfe der in R implementierten Funktion `cor(...)`
+berechnet und alle drei Korrelationsmaße werden tabellarisch in einem Data-Frame in R dargestellt. Der Nutzer kann selbst entscheiden, ob
+alle Beobachtungen oder nur vollständige Beobachtungen (keine NAs) benutzt werden sollen.
 
 **2(v)** Funktion: `visualisierung(merkmal1, merkmal2, merkmal3, m1name, m2name, m3name)`
 Bei der Darstellung 3er kategorialer Merkmale wurde sich hier für die Verwendung eines Mosaikplots entscheiden. Auch wenn dieser für nicht direkt intuitiv zu verstehen ist, so lassen sich mehrere Merkmale mit diesem am anschaulichsten darstellen. Lesbarkeitsprobleme treten hierbei auf wenn kardinale Merkmale verwendet werden welche einen großen Wertebereich annehmen können.
