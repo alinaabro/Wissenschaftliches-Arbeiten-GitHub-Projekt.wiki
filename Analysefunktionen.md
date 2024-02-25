@@ -13,3 +13,6 @@ Die dritte Funktion „bivariate_stat“, dient der geeigneten bivariate und des
 **2(v)** Funktion: `visualisierung(merkmal1, merkmal2, merkmal3, m1name, m2name, m3name)`
 Bei der Darstellung 3er kategorialer Merkmale wurde sich hier für die Verwendung eines Mosaikplots entscheiden. Auch wenn dieser für nicht direkt intuitiv zu verstehen ist, so lassen sich mehrere Merkmale mit diesem am anschaulichsten darstellen. Lesbarkeitsprobleme treten hierbei auf wenn kardinale Merkmale verwendet werden welche einen großen Wertebereich annehmen können.
 
+
+**2(vi)** Funktion: `plot_grouped_histogram <- function(metrVar, katVar, legend_names = NA, data = daten, ...)`
+Die Funktion erstellt ein Histogramm von Werten aus `metrVar`, gruppiert nach Werten aus `katVar` (und auch nach fehlenden Werten, wenn diese vorhanden sind). So kann man den Zusammenhang zwischen einer metrischen und einer kategoriellen Variable visualisieren. Es ist dabei nicht empfohlen, die Funktion mit kategoriellen Variablen mit größer Anzahl der Ausprägungen zu verwenden. Man kann mit legend_names selbst die Legendebeschriftungen eingeben, und mit anderen Parametern das Graphiklayout anpassen, z.B. `main = "Zusammenhang zwischen A und B`.
